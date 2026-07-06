@@ -67,5 +67,58 @@ class Program
                     DisplayMenu();
                 }
             }
+            //Task5
+            {
+                static bool IsEven(int number)
+                {
+                    return number % 2 == 0;
+                }
+
+                static void Main(string[] args)
+                {
+                    Console.Write("Enter a number: ");
+                    int num = Convert.ToInt32(Console.ReadLine());
+
+                    bool result = IsEven(num);
+
+                    if (result)
+                    {
+                        Console.WriteLine("Even");
+                    }
+                    else
+                    {
+                        Console.WriteLine("Odd");
+                    }
+                }
+            }
+            //Task6
+            {
+                static double CalculateArea(double length, double width)
+                {
+                    return length * width;
+                }
+
+                static double CalculatePerimeter(double length, double width)
+                {
+                    return 2 * (length + width);
+                }
+
+                static void Main(string[] args)
+                {
+                    Console.Write("Enter length: ");
+                    double length = Convert.ToDouble(Console.ReadLine());
+
+                    Console.Write("Enter width: ");
+                    double width = Convert.ToDouble(Console.ReadLine());
+
+                    double area = CalculateArea(length, width);
+                    double perimeter = CalculatePerimeter(length, width);
+
+                    Console.WriteLine("Area = " + area);
+                    Console.WriteLine("Perimeter = " + perimeter);
+                }
+            }
+            //Task7
+            
     }
 }
