@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("sparkToCode")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b662e0ecea12d46624a80e4d5367b6154f1a239c")]
 [assembly: System.Reflection.AssemblyProductAttribute("sparkToCode")]
 [assembly: System.Reflection.AssemblyTitleAttribute("sparkToCode")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
