@@ -144,6 +144,50 @@ class Program
                     Console.WriteLine("Grade = " + grade);
                 }
             }
+            //Task8
+            {
+                static void Countdown(int start)
+                {
+                    for (int i = start; i >= 1; i--)
+                    {
+                        Console.WriteLine(i);
+                    }
+                }
+
+                static void Main(string[] args)
+                {
+                    Console.Write("Enter starting number: ");
+                    int num = Convert.ToInt32(Console.ReadLine());
+
+                    Countdown(num);
+                }
+            }
+            //Task9
+            {
+                static int Multiply(int a, int b)
+                {
+                    return a * b;
+                }
+
+                static double Multiply(double a, double b)
+                {
+                    return a * b;
+                }
+
+                static int Multiply(int a, int b, int c)
+                {
+                    return a * b * c;
+                }
+
+                static void Main(string[] args)
+                {
+                    Console.WriteLine("Multiply (2 ints): " + Multiply(2, 3));
+
+                    Console.WriteLine("Multiply (2 doubles): " + Multiply(2.5, 3.5));
+
+                    Console.WriteLine("Multiply (3 ints): " + Multiply(2, 3, 4));
+                }
+            }
             
     }
 }
