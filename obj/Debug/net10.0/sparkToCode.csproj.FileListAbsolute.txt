@@ -1,0 +1,4 @@
+/Users/tasneeemsaud/RiderProjects/Task3/obj/Debug/net10.0/sparkToCode.GeneratedMSBuildEditorConfig.editorconfig
+/Users/tasneeemsaud/RiderProjects/Task3/obj/Debug/net10.0/sparkToCode.AssemblyInfoInputs.cache
+/Users/tasneeemsaud/RiderProjects/Task3/obj/Debug/net10.0/sparkToCode.AssemblyInfo.cs
+/Users/tasneeemsaud/RiderProjects/Task3/obj/Debug/net10.0/sparkToCode.csproj.CoreCompileInputs.cache
